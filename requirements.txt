@@ -1,1 +1,4 @@
-PyQt6>=6.4.0 
+PyQt6>=6.4.0
+Flask==2.3.3
+Flask-CORS==4.0.0
+gunicorn==21.2.0 
