@@ -1,0 +1,20 @@
+# 云端数据库配置示例
+# 将此文件重命名为 .env 并填入真实的数据库连接信息
+
+DATABASE_HOST=your-postgresql-host
+DATABASE_NAME=your-database-name
+DATABASE_USER=your-username
+DATABASE_PASSWORD=your-password
+DATABASE_PORT=5432
+
+# 免费PostgreSQL服务推荐：
+# 1. ElephantSQL (https://www.elephantsql.com/) - 免费20MB
+# 2. Neon (https://neon.tech/) - 免费500MB
+# 3. Supabase (https://supabase.com/) - 免费500MB
+
+# ElephantSQL 示例配置：
+# DATABASE_HOST=batyr.db.elephantsql.com
+# DATABASE_NAME=your-instance-name
+# DATABASE_USER=your-instance-name
+# DATABASE_PASSWORD=your-generated-password
+# DATABASE_PORT=5432 

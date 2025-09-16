@@ -10,7 +10,13 @@ from PyQt6.QtGui import QAction, QIcon, QKeySequence
 import csv
 import os
 from datetime import datetime
-from database import DatabaseManager
+import load_env  # 加载环境变量
+try:
+    from database_cloud import CloudDatabaseManager as DatabaseManager
+    print("使用云端数据库连接")
+except ImportError:
+    from database import DatabaseManager
+    print("使用本地数据库连接")
 import re
 
 class EnhancedTableWidget(QTableWidget):

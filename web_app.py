@@ -1,6 +1,11 @@
 from flask import Flask, request, jsonify, render_template, send_from_directory
 from flask_cors import CORS
-from database import DatabaseManager
+try:
+    from database_cloud import CloudDatabaseManager as DatabaseManager
+    print("Web应用使用云端数据库连接")
+except ImportError:
+    from database import DatabaseManager
+    print("Web应用使用本地数据库连接")
 import os
 import json
 from datetime import datetime
